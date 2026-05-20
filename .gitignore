@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ChromaDB vector store (persistent data)
+backend/chroma_db/
+chroma_db/
+
+# Sentence-transformers cache
+.cache/
+~/.cache/huggingface/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Ruff (if used)
+.ruff_cache/
+
+# Docker
+.docker/

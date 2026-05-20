@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# ChromaDB (persistent volume, no incluir en la imagen)
+backend/chroma_db/
+chroma_db/
+
+# Entorno
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Git
+.git/
+.gitignore
+
+# Infra
+infra/
